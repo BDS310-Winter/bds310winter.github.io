@@ -1,0 +1,11 @@
+title: BDS 310 - Foundations in Biological Data Sciences
+description: Course materials and resources
+
+remote_theme: mmistakes/minimal-mistakes
+minimal_mistakes_skin: default
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+search: true
