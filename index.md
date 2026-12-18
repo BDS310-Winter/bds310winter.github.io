@@ -7,7 +7,7 @@ classes: wide
 
 ## Welcome
 
-Welcome to Introduction to Python in Biological Data Science!
+Welcome to Foundations in Biological Data Science!
 
 This course introduces Python programming and its
 applications in biological data analysis.
