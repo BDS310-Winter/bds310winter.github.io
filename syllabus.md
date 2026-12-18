@@ -87,10 +87,10 @@ There are no required textbooks for this class, but the following references are
 
 ## Homework Submission and Late Policy
 
-•	Homework will be posted one week before the deadline (Thursdays at 11:59pm)
-•	All homework will be completed on the DataScience JupyterHub. Access to this site is available through Canvas. Click the homework repository link in Canvas and it will direct you to the homework folder within your personal directory (this directory is labeled with your ONID). When new homework is available, click the BDS 310 Homework repository link again. You will not lose any saved work.
-•	Submission of homework is through Gradescope. After running all cells, save the notebook and run the grader.export() cell. This will export the notebook and create a .zip file (please preserve the name of the notebook, e.g. hw01.ipynb). Download this file into your computer and upload it to Gradescope. Access to Gradescope is through Canvas or this link.
-•	Each student will receive one (1) grace period of 72 hours for late submission (homework due on Thursday 11:59 pm would be due on Sunday 11:59 pm). Late submission past the deadline will be considered at instructor’s discretion and will receive 50% deduction. The grace period does not apply to the last homework (HW06).
+- Homework will be posted one week before the deadline (Thursdays at 11:59pm)
+- All homework will be completed on the DataScience JupyterHub. Access to this site is available through Canvas. Click the homework repository link in Canvas and it will direct you to the homework folder within your personal directory (this directory is labeled with your ONID). When new homework is available, click the BDS 310 Homework repository link again. You will not lose any saved work.
+- Submission of homework is through Gradescope. After running all cells, save the notebook and run the grader.export() cell. This will export the notebook and create a .zip file (please preserve the name of the notebook, e.g. hw01.ipynb). Download this file into your computer and upload it to Gradescope. Access to Gradescope is through Canvas or this link.
+- Each student will receive one (1) grace period of 72 hours for late submission (homework due on Thursday 11:59 pm would be due on Sunday 11:59 pm). Late submission past the deadline will be considered at instructor’s discretion and will receive 50% deduction. The grace period does not apply to the last homework (HW06).
 
 ## Academic Dishonesty and AI tools
 
