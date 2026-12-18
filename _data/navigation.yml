@@ -1,0 +1,12 @@
+main:
+  - title: "Home"
+    url: /
+    
+  - title: "Schedule"
+    url: /schedule/
+
+  - title: "Syllabus"
+    url: /syllabus/
+
+  - title: "Resources"
+    url: /resources/
