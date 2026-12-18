@@ -8,7 +8,7 @@ classes: wide
 
 | Week | Topic | Reading | Homework |
 |:---:|---|---|---|
-| 0 | Course overview and Intro to Unix/Python | [Jupyter Notebook](https://courses.ems.psu.edu/geog489/node/2204) | HW0 due Thurs 01/14 |
+| 0 | Course overview and intro to Unix/Python | [Jupyter Notebook](https://courses.ems.psu.edu/geog489/node/2204) | HW0 due Thurs 01/14 |
 | 1 | Unix shell basics | [The Unix shell](https://swcarpentry.github.io/shell-novice/), [Unix basics tutorial](https://computing.stat.berkeley.edu/tutorial-unix-basics/) | HW01 due Thurs 01/21 |
 | 2 | Python fundamentals - variables, data types, plotting | [Python documentation](https://docs.python.org/3/), [Matplotlib examples](https://matplotlib.org/stable/plot_types/index.html) | HW02 due Thurs 01/28 |
 | 3 | For loops | [Repeating actions with loops](https://swcarpentry.github.io/python-novice-inflammation/05-loop.html) | — |
