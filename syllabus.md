@@ -76,7 +76,7 @@ Learning outcomes will be measured through the following assessment:
 
 ## Learning Resources
 
-There are no textbooks required for this class, but the following references are recommended. Online resources for practice exercises are also available on the class website.
+There are no required textbooks for this class, but the following references are recommended. Online resources for practice exercises are also available on the class website.
 
 [Python 3.15.3 documentation](https://docs.python.org/3/)
 
