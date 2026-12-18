@@ -15,10 +15,13 @@ applications in biological data analysis.
 ## Course Information
 
 **Instructor:** Eric Nazareno (eric.nazareno@oregonstate.edu)
+
 **Learning Assistants:** Garrett Vetter (vetterg@oregonstate.edu), Sophia Kamsha (kamshas@oregonstate.edu)
 
 **Term:** Winter 2027
+
 **Lectures:** Monday/Wednesday 8:30-10 am, Cordley 2602
+
 **Recitation:** Monday 10-11:50 am, Cordley 2602
 
 ## Learning Objectives
