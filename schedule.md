@@ -13,7 +13,7 @@ classes: wide
 | 2 | Python fundamentals - variables, data types, plotting | [Python documentation](https://docs.python.org/3/), [Matplotlib examples](https://matplotlib.org/stable/plot_types/index.html) | HW02 due Thurs 01/28 |
 | 3 | For loops | [Repeating actions with loops](https://swcarpentry.github.io/python-novice-inflammation/05-loop.html) | — |
 | 4 | Choices and conditional statements, Quiz 1 | In-class quiz, Wed 02/03 | Quiz, 1 02/03 |
-| 5 | WHile loops, functions | [Functions reference](https://github.com/mbakker7/exploratory_computing_with_python/blob/master/notebook4_functions/py_exploratory_comp_4_sol.ipynb) | HW03 due Thurs 02/11 |
+| 5 | While loops, functions | [Functions reference](https://github.com/mbakker7/exploratory_computing_with_python/blob/master/notebook4_functions/py_exploratory_comp_4_sol.ipynb) | HW03 due Thurs 02/11 |
 | 6 | Dictionaries, intro to pandas | [Dictionary reference](https://allendowney.github.io/ThinkPython/chap10.html), [Pandas basics](https://github.com/mbakker7/exploratory_computing_with_python/blob/master/notebook8_pandas/py_exploratory_comp_8_sol.ipynb) | HW04 due Thurs 02/18 |
 | 7 | Data visualization, pandas | [Visualization with Pandas](https://www.geeksforgeeks.org/pandas/pandas-built-in-data-visualization-ml/) | HW05 due Thurs 02/25 |
 | 8 | Data visualization, Quiz 2 | In-class quiz, Wed 03/03| Quiz 2, 03/03 |
