@@ -6,7 +6,6 @@ author_profile: false
 classes: wide
 ---
 
-# Syllabus
 BDS 310 – Foundations of Biological Data Sciences
 
 Winter 2027 (3 credits)
