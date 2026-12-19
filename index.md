@@ -5,8 +5,6 @@ author_profile: false
 classes: wide
 ---
 
-## Welcome
-
 Welcome to Foundations in Biological Data Sciences!
 
 This course introduces Python programming and its
