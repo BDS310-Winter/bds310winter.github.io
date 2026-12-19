@@ -83,7 +83,6 @@ There are no required textbooks for this class, but the following references are
 
 [Think Python, 3rd Edition](https://allendowney.github.io/ThinkPython/index.html)
 
-
 ## Homework Submission and Late Policy
 
 - Homework will be posted one week before the deadline (Thursdays at 11:59pm)
