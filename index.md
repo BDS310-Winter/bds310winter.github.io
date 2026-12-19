@@ -22,6 +22,8 @@ applications in biological data analysis.
 
 **Recitation:** Monday 10-11:50 am, Cordley 2602
 
+**Map:** [Cordley Hall](https://map.oregonstate.edu/?building=Cord&id=2243#!m/1027609?s/)
+
 ## Learning Objectives
 
 -	Organize, visualize, and perform quantitative analysis of biological data
