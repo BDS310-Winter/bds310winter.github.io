@@ -1,13 +1,13 @@
 ---
 layout: single
-title: "BDS 310 - Foundations in Biological Data Sciences"
+title: "Foundations in Biological Data Sciences"
 author_profile: false
 classes: wide
 ---
 
 ## Welcome
 
-Welcome to Foundations in Biological Data Science!
+Welcome to Foundations in Biological Data Sciences!
 
 This course introduces Python programming and its
 applications in biological data analysis.
