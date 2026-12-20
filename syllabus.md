@@ -14,12 +14,12 @@ Oregon State University
 
 ## Instructor
 
-Eric Nazareno (eric.nazareno@oregonstate.edu)
+Eric Nazareno [eric.nazareno@oregonstate.edu](mailto:eric.nazareno@oregonstate.edu)
 
 ## Learning Assistants (LAs)
 
-Garrett Vetter (vetterg@oregonstate.edu),
-Sophia Kamsha (kamshas@oregonstate.edu)
+Garrett Vetter [vetterg@oregonstate.edu](mailto:vetterg@oregonstate.edu),
+Sophia Kamsha [kamshas@oregonstate.edu](mailto:kamshas@oregonstate.edu)
 
 ## Course Information
 -	Class meetings: Monday/Wednesday 8:30-10 am, Cordley 2602
@@ -100,8 +100,9 @@ OSU strives to promote diversity encompassing differences in age, race, color, r
 
 ## Student Support Declarations
 
-Reach Out for Success, Statement Regarding Students with Disabilities, Student Conduct Expectations, Student Bill of Rights, and Academic Calendar resources are available here: https://curriculummanagement.oregonstate.edu/student-support-declarations.
-Student Learning Experience Survey
+Reach Out for Success, Statement Regarding Students with Disabilities, Student Conduct Expectations, Student Bill of Rights, and Academic Calendar resources are available here: <https://curriculummanagement.oregonstate.edu/student-support-declarations>.
+
+## Student Learning Experience Survey
 
 Online Student Learning Experience surveys open to students the Wednesday of week 9 and close the Sunday before Finals Week. Students will receive notification, instructions, and the link through their ONID email. Survey results are extremely important and are used to help improve courses and the learning experience of future students. Responses are anonymous (unless a student chooses to “sign” their comments, agreeing to relinquish anonymity of written comments) and are not available to instructors until after grades have been posted. The results of scaled questions and signed comments go to both the instructor and their unit head/supervisor. Anonymous (unsigned) comments go to the instructor only. Additionally, there will be a BDS 310 midterm course evaluation at the end of week 5.
 
