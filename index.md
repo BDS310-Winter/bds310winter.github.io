@@ -12,9 +12,9 @@ applications in biological data analysis.
 
 ## Course Information
 
-**Instructor:** Eric Nazareno (eric.nazareno@oregonstate.edu)
+**Instructor:** Eric Nazareno [eric.nazareno@oregonstate.edu](mailto:eric.nazareno@oregonstate.edu)
 
-**Learning Assistants:** Garrett Vetter (vetterg@oregonstate.edu), Sophia Kamsha (kamshas@oregonstate.edu)
+**Learning Assistants:** Garrett Vetter [vetterg@oregonstate.edu](mailto:vetterg@oregonstate.edu), Sophia Kamsha [kamshas@oregonstate.edu](mailto:kamshas@oregonstate.edu)
 
 **Term:** Winter 2027
 
