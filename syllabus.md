@@ -14,12 +14,12 @@ Oregon State University
 
 ## Instructor
 
-Eric Nazareno [eric.nazareno@oregonstate.edu](mailto:eric.nazareno@oregonstate.edu)
+Eric Nazareno ([eric.nazareno@oregonstate.edu](mailto:eric.nazareno@oregonstate.edu))
 
 ## Learning Assistants (LAs)
 
-Garrett Vetter [vetterg@oregonstate.edu](mailto:vetterg@oregonstate.edu),
-Sophia Kamsha [kamshas@oregonstate.edu](mailto:kamshas@oregonstate.edu)
+Garrett Vetter ([vetterg@oregonstate.edu](mailto:vetterg@oregonstate.edu)),
+Sophia Kamsha ([kamshas@oregonstate.edu](mailto:kamshas@oregonstate.edu))
 
 ## Course Information
 -	Class meetings: Monday/Wednesday 8:30-10 am, Cordley 2602
