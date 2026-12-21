@@ -3,7 +3,7 @@ layout: single
 title: "Course Schedule"
 permalink: /schedule/
 author_profile: false
-classes: wide
+classes: wide course-schedule
 ---
 
 | Week | Topic | Reading | Homework |
