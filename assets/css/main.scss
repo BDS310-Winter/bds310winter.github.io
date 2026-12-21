@@ -26,4 +26,17 @@
     .page__footer footer {
         max-width: 85%;
     }
+    /* Larger course schedule table on desktop only */
+@media (min-width: 1024px) {
+
+    .course-schedule .page__content table {
+        display: table;
+        width: 100%;
+        font-size: 1em;
+    }
+
+    .course-schedule .page__content th,
+    .course-schedule .page__content td {
+        padding: 12px 15px;
+    }
 }
