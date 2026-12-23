@@ -8,8 +8,8 @@ classes: wide course-schedule
 
 | Week | Topic | Reading | Homework |
 |:---:|---|---|---|
-| 0<br>01/04,01/06 | Course overview and intro to Unix/Python | [Jupyter Notebook](https://courses.ems.psu.edu/geog489/node/2204) | HW0 due Thurs 01/14 |
-| 1<br>01/11,01/13  | Unix shell basics | [The Unix shell](https://swcarpentry.github.io/shell-novice/), [Unix basics tutorial](https://computing.stat.berkeley.edu/tutorial-unix-basics/) | HW01 due Thurs 01/21 |
+| 0<br>01/04, 01/06 | Course overview and intro to Unix/Python | [Jupyter Notebook](https://courses.ems.psu.edu/geog489/node/2204) | HW0 due Thurs 01/14 |
+| 1<br>01/11, 01/13  | Unix shell basics | [The Unix shell](https://swcarpentry.github.io/shell-novice/), [Unix basics tutorial](https://computing.stat.berkeley.edu/tutorial-unix-basics/) | HW01 due Thurs 01/21 |
 | 2<br>01/20 | Python fundamentals - variables, data types, plotting | [Python documentation](https://docs.python.org/3/), [Matplotlib examples](https://matplotlib.org/stable/plot_types/index.html) | HW02 due Thurs 01/28 |
 | 3<br>01/25, 01/27 | For loops | [Repeating actions with loops](https://swcarpentry.github.io/python-novice-inflammation/05-loop.html) | — |
 | 4<br>02/01, 02/03 | Choices and conditional statements, Quiz 1 | In-class quiz, Wed 02/03 | **Quiz 1, 02/03** |
